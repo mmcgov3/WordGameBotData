@@ -1,0 +1,45 @@
+{
+  "lifetime": {
+    "matt_mcgovern": {
+      "crossclimb": 1,
+      "patches": 1,
+      "queens": 1,
+      "tango": 1,
+      "total": 6,
+      "wend": 1,
+      "wordle": 0,
+      "zip": 1
+    }
+  },
+  "meta": {
+    "last_processed_day_ny": "2026-07-20"
+  },
+  "monthly": {
+    "2026-07": {
+      "matt_mcgovern": {
+        "crossclimb": 1,
+        "patches": 1,
+        "queens": 1,
+        "tango": 1,
+        "total": 6,
+        "wend": 1,
+        "wordle": 0,
+        "zip": 1
+      }
+    }
+  },
+  "yearly": {
+    "2026": {
+      "matt_mcgovern": {
+        "crossclimb": 1,
+        "patches": 1,
+        "queens": 1,
+        "tango": 1,
+        "total": 6,
+        "wend": 1,
+        "wordle": 0,
+        "zip": 1
+      }
+    }
+  }
+}
