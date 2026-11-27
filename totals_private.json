@@ -3,26 +3,26 @@
     "elidarose": {
       "crossclimb": 205,
       "patches": 46,
-      "queens": 157,
-      "tango": 109,
-      "total": 944,
-      "wend": 68,
+      "queens": 158,
+      "tango": 110,
+      "total": 947,
+      "wend": 69,
       "wordle": 190,
       "zip": 169
     },
     "matt_mcgovern": {
-      "crossclimb": 96,
-      "patches": 67,
+      "crossclimb": 97,
+      "patches": 68,
       "queens": 152,
       "tango": 223,
-      "total": 924,
+      "total": 928,
       "wend": 47,
-      "wordle": 165,
-      "zip": 174
+      "wordle": 166,
+      "zip": 175
     }
   },
   "meta": {
-    "last_processed_day_ny": "2026-11-25"
+    "last_processed_day_ny": "2026-11-26"
   },
   "monthly": {
     "2026-01": {
@@ -221,22 +221,22 @@
       "elidarose": {
         "crossclimb": 19,
         "patches": 12,
-        "queens": 16,
-        "tango": 8,
-        "total": 97,
-        "wend": 15,
+        "queens": 17,
+        "tango": 9,
+        "total": 100,
+        "wend": 16,
         "wordle": 13,
         "zip": 14
       },
       "matt_mcgovern": {
-        "crossclimb": 5,
-        "patches": 12,
+        "crossclimb": 6,
+        "patches": 13,
         "queens": 8,
         "tango": 17,
-        "total": 78,
+        "total": 82,
         "wend": 9,
-        "wordle": 16,
-        "zip": 11
+        "wordle": 17,
+        "zip": 12
       }
     }
   },
@@ -245,22 +245,22 @@
       "elidarose": {
         "crossclimb": 205,
         "patches": 46,
-        "queens": 157,
-        "tango": 109,
-        "total": 944,
-        "wend": 68,
+        "queens": 158,
+        "tango": 110,
+        "total": 947,
+        "wend": 69,
         "wordle": 190,
         "zip": 169
       },
       "matt_mcgovern": {
-        "crossclimb": 96,
-        "patches": 67,
+        "crossclimb": 97,
+        "patches": 68,
         "queens": 152,
         "tango": 223,
-        "total": 924,
+        "total": 928,
         "wend": 47,
-        "wordle": 165,
-        "zip": 174
+        "wordle": 166,
+        "zip": 175
       }
     }
   }
