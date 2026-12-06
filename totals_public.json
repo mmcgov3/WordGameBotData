@@ -23,9 +23,9 @@
     "Jeet Heslin - Georgetown": {
       "crossclimb": 4,
       "patches": 4,
-      "queens": 19,
+      "queens": 20,
       "tango": 3,
-      "total": 40,
+      "total": 41,
       "wend": 2,
       "wordle": 0,
       "zip": 8
@@ -43,19 +43,19 @@
       "patches": 40,
       "queens": 86,
       "tango": 94,
-      "total": 705,
+      "total": 706,
       "wend": 50,
       "wordle": 136,
-      "zip": 126
+      "zip": 127
     },
     "matt_mcgovern": {
-      "crossclimb": 62,
-      "patches": 48,
+      "crossclimb": 63,
+      "patches": 49,
       "queens": 81,
-      "tango": 179,
-      "total": 644,
-      "wend": 36,
-      "wordle": 126,
+      "tango": 180,
+      "total": 649,
+      "wend": 37,
+      "wordle": 127,
       "zip": 112
     },
     "\ud83d\udc22\ud83d\udc0d\ud83e\udd8e\ud83e\udd96\ud83e\udeb2andrea": {
@@ -70,7 +70,7 @@
     }
   },
   "meta": {
-    "last_processed_day_ny": "2026-12-04"
+    "last_processed_day_ny": "2026-12-05"
   },
   "monthly": {
     "2026-01": {
@@ -511,9 +511,9 @@
       "Jeet Heslin - Georgetown": {
         "crossclimb": 0,
         "patches": 1,
-        "queens": 0,
+        "queens": 1,
         "tango": 0,
-        "total": 1,
+        "total": 2,
         "wend": 0,
         "wordle": 0,
         "zip": 0
@@ -523,19 +523,19 @@
         "patches": 1,
         "queens": 1,
         "tango": 1,
-        "total": 12,
+        "total": 13,
         "wend": 2,
         "wordle": 2,
-        "zip": 3
+        "zip": 4
       },
       "matt_mcgovern": {
-        "crossclimb": 1,
-        "patches": 2,
+        "crossclimb": 2,
+        "patches": 3,
         "queens": 2,
-        "tango": 2,
-        "total": 10,
-        "wend": 1,
-        "wordle": 2,
+        "tango": 3,
+        "total": 15,
+        "wend": 2,
+        "wordle": 3,
         "zip": 0
       }
     }
@@ -565,9 +565,9 @@
       "Jeet Heslin - Georgetown": {
         "crossclimb": 4,
         "patches": 4,
-        "queens": 19,
+        "queens": 20,
         "tango": 3,
-        "total": 40,
+        "total": 41,
         "wend": 2,
         "wordle": 0,
         "zip": 8
@@ -585,19 +585,19 @@
         "patches": 40,
         "queens": 86,
         "tango": 94,
-        "total": 705,
+        "total": 706,
         "wend": 50,
         "wordle": 136,
-        "zip": 126
+        "zip": 127
       },
       "matt_mcgovern": {
-        "crossclimb": 62,
-        "patches": 48,
+        "crossclimb": 63,
+        "patches": 49,
         "queens": 81,
-        "tango": 179,
-        "total": 644,
-        "wend": 36,
-        "wordle": 126,
+        "tango": 180,
+        "total": 649,
+        "wend": 37,
+        "wordle": 127,
         "zip": 112
       },
       "\ud83d\udc22\ud83d\udc0d\ud83e\udd8e\ud83e\udd96\ud83e\udeb2andrea": {
