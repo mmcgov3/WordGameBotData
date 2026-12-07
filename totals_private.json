@@ -1,28 +1,28 @@
 {
   "lifetime": {
     "elidarose": {
-      "crossclimb": 209,
+      "crossclimb": 210,
       "patches": 49,
-      "queens": 159,
+      "queens": 160,
       "tango": 113,
-      "total": 973,
-      "wend": 71,
+      "total": 977,
+      "wend": 72,
       "wordle": 195,
-      "zip": 177
+      "zip": 178
     },
     "matt_mcgovern": {
       "crossclimb": 101,
-      "patches": 73,
+      "patches": 74,
       "queens": 159,
-      "tango": 228,
-      "total": 959,
+      "tango": 229,
+      "total": 961,
       "wend": 53,
       "wordle": 170,
       "zip": 175
     }
   },
   "meta": {
-    "last_processed_day_ny": "2026-12-05"
+    "last_processed_day_ny": "2026-12-06"
   },
   "monthly": {
     "2026-01": {
@@ -241,21 +241,21 @@
     },
     "2026-12": {
       "elidarose": {
-        "crossclimb": 2,
+        "crossclimb": 3,
         "patches": 1,
-        "queens": 1,
+        "queens": 2,
         "tango": 1,
-        "total": 13,
-        "wend": 2,
+        "total": 17,
+        "wend": 3,
         "wordle": 2,
-        "zip": 4
+        "zip": 5
       },
       "matt_mcgovern": {
         "crossclimb": 2,
-        "patches": 3,
+        "patches": 4,
         "queens": 3,
-        "tango": 3,
-        "total": 16,
+        "tango": 4,
+        "total": 18,
         "wend": 2,
         "wordle": 3,
         "zip": 0
@@ -265,21 +265,21 @@
   "yearly": {
     "2026": {
       "elidarose": {
-        "crossclimb": 209,
+        "crossclimb": 210,
         "patches": 49,
-        "queens": 159,
+        "queens": 160,
         "tango": 113,
-        "total": 973,
-        "wend": 71,
+        "total": 977,
+        "wend": 72,
         "wordle": 195,
-        "zip": 177
+        "zip": 178
       },
       "matt_mcgovern": {
         "crossclimb": 101,
-        "patches": 73,
+        "patches": 74,
         "queens": 159,
-        "tango": 228,
-        "total": 959,
+        "tango": 229,
+        "total": 961,
         "wend": 53,
         "wordle": 170,
         "zip": 175
