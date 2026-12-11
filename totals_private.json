@@ -2,12 +2,12 @@
   "lifetime": {
     "elidarose": {
       "crossclimb": 212,
-      "patches": 51,
-      "queens": 162,
-      "tango": 113,
-      "total": 987,
-      "wend": 72,
-      "wordle": 197,
+      "patches": 52,
+      "queens": 163,
+      "tango": 114,
+      "total": 992,
+      "wend": 73,
+      "wordle": 198,
       "zip": 180
     },
     "matt_mcgovern": {
@@ -15,14 +15,14 @@
       "patches": 75,
       "queens": 160,
       "tango": 232,
-      "total": 972,
+      "total": 973,
       "wend": 56,
       "wordle": 171,
-      "zip": 176
+      "zip": 177
     }
   },
   "meta": {
-    "last_processed_day_ny": "2026-12-09"
+    "last_processed_day_ny": "2026-12-10"
   },
   "monthly": {
     "2026-01": {
@@ -242,12 +242,12 @@
     "2026-12": {
       "elidarose": {
         "crossclimb": 5,
-        "patches": 3,
-        "queens": 4,
-        "tango": 1,
-        "total": 27,
-        "wend": 3,
-        "wordle": 4,
+        "patches": 4,
+        "queens": 5,
+        "tango": 2,
+        "total": 32,
+        "wend": 4,
+        "wordle": 5,
         "zip": 7
       },
       "matt_mcgovern": {
@@ -255,10 +255,10 @@
         "patches": 5,
         "queens": 4,
         "tango": 7,
-        "total": 29,
+        "total": 30,
         "wend": 5,
         "wordle": 4,
-        "zip": 1
+        "zip": 2
       }
     }
   },
@@ -266,12 +266,12 @@
     "2026": {
       "elidarose": {
         "crossclimb": 212,
-        "patches": 51,
-        "queens": 162,
-        "tango": 113,
-        "total": 987,
-        "wend": 72,
-        "wordle": 197,
+        "patches": 52,
+        "queens": 163,
+        "tango": 114,
+        "total": 992,
+        "wend": 73,
+        "wordle": 198,
         "zip": 180
       },
       "matt_mcgovern": {
@@ -279,10 +279,10 @@
         "patches": 75,
         "queens": 160,
         "tango": 232,
-        "total": 972,
+        "total": 973,
         "wend": 56,
         "wordle": 171,
-        "zip": 176
+        "zip": 177
       }
     }
   }
