@@ -1,11 +1,11 @@
 {
   "lifetime": {
     "elidarose": {
-      "crossclimb": 214,
-      "patches": 53,
+      "crossclimb": 215,
+      "patches": 54,
       "queens": 163,
       "tango": 114,
-      "total": 997,
+      "total": 999,
       "wend": 73,
       "wordle": 199,
       "zip": 181
@@ -13,16 +13,16 @@
     "matt_mcgovern": {
       "crossclimb": 102,
       "patches": 76,
-      "queens": 162,
-      "tango": 234,
-      "total": 982,
-      "wend": 58,
-      "wordle": 172,
-      "zip": 178
+      "queens": 163,
+      "tango": 235,
+      "total": 987,
+      "wend": 59,
+      "wordle": 173,
+      "zip": 179
     }
   },
   "meta": {
-    "last_processed_day_ny": "2026-12-12"
+    "last_processed_day_ny": "2026-12-13"
   },
   "monthly": {
     "2026-01": {
@@ -241,11 +241,11 @@
     },
     "2026-12": {
       "elidarose": {
-        "crossclimb": 7,
-        "patches": 5,
+        "crossclimb": 8,
+        "patches": 6,
         "queens": 5,
         "tango": 2,
-        "total": 37,
+        "total": 39,
         "wend": 4,
         "wordle": 6,
         "zip": 8
@@ -253,23 +253,23 @@
       "matt_mcgovern": {
         "crossclimb": 3,
         "patches": 6,
-        "queens": 6,
-        "tango": 9,
-        "total": 39,
-        "wend": 7,
-        "wordle": 5,
-        "zip": 3
+        "queens": 7,
+        "tango": 10,
+        "total": 44,
+        "wend": 8,
+        "wordle": 6,
+        "zip": 4
       }
     }
   },
   "yearly": {
     "2026": {
       "elidarose": {
-        "crossclimb": 214,
-        "patches": 53,
+        "crossclimb": 215,
+        "patches": 54,
         "queens": 163,
         "tango": 114,
-        "total": 997,
+        "total": 999,
         "wend": 73,
         "wordle": 199,
         "zip": 181
@@ -277,12 +277,12 @@
       "matt_mcgovern": {
         "crossclimb": 102,
         "patches": 76,
-        "queens": 162,
-        "tango": 234,
-        "total": 982,
-        "wend": 58,
-        "wordle": 172,
-        "zip": 178
+        "queens": 163,
+        "tango": 235,
+        "total": 987,
+        "wend": 59,
+        "wordle": 173,
+        "zip": 179
       }
     }
   }
