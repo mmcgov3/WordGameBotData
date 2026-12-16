@@ -23,9 +23,9 @@
     "Jeet Heslin - Georgetown": {
       "crossclimb": 5,
       "patches": 6,
-      "queens": 26,
+      "queens": 27,
       "tango": 5,
-      "total": 56,
+      "total": 57,
       "wend": 4,
       "wordle": 0,
       "zip": 10
@@ -39,24 +39,24 @@
       "zip": 0
     },
     "elidarose": {
-      "crossclimb": 179,
+      "crossclimb": 180,
       "patches": 44,
       "queens": 86,
-      "tango": 94,
-      "total": 724,
+      "tango": 95,
+      "total": 726,
       "wend": 51,
       "wordle": 140,
       "zip": 130
     },
     "matt_mcgovern": {
       "crossclimb": 64,
-      "patches": 51,
-      "queens": 83,
+      "patches": 52,
+      "queens": 84,
       "tango": 186,
-      "total": 672,
-      "wend": 42,
-      "wordle": 130,
-      "zip": 116
+      "total": 677,
+      "wend": 43,
+      "wordle": 131,
+      "zip": 117
     },
     "\ud83d\udc22\ud83d\udc0d\ud83e\udd8e\ud83e\udd96\ud83e\udeb2andrea": {
       "crossclimb": 49,
@@ -70,7 +70,7 @@
     }
   },
   "meta": {
-    "last_processed_day_ny": "2026-12-13"
+    "last_processed_day_ny": "2026-12-14"
   },
   "monthly": {
     "2026-01": {
@@ -511,32 +511,32 @@
       "Jeet Heslin - Georgetown": {
         "crossclimb": 1,
         "patches": 3,
-        "queens": 7,
+        "queens": 8,
         "tango": 2,
-        "total": 17,
+        "total": 18,
         "wend": 2,
         "wordle": 0,
         "zip": 2
       },
       "elidarose": {
-        "crossclimb": 8,
+        "crossclimb": 9,
         "patches": 5,
         "queens": 1,
-        "tango": 1,
-        "total": 31,
+        "tango": 2,
+        "total": 33,
         "wend": 3,
         "wordle": 6,
         "zip": 7
       },
       "matt_mcgovern": {
         "crossclimb": 3,
-        "patches": 5,
-        "queens": 4,
+        "patches": 6,
+        "queens": 5,
         "tango": 9,
-        "total": 38,
-        "wend": 7,
-        "wordle": 6,
-        "zip": 4
+        "total": 43,
+        "wend": 8,
+        "wordle": 7,
+        "zip": 5
       }
     }
   },
@@ -565,9 +565,9 @@
       "Jeet Heslin - Georgetown": {
         "crossclimb": 5,
         "patches": 6,
-        "queens": 26,
+        "queens": 27,
         "tango": 5,
-        "total": 56,
+        "total": 57,
         "wend": 4,
         "wordle": 0,
         "zip": 10
@@ -581,24 +581,24 @@
         "zip": 0
       },
       "elidarose": {
-        "crossclimb": 179,
+        "crossclimb": 180,
         "patches": 44,
         "queens": 86,
-        "tango": 94,
-        "total": 724,
+        "tango": 95,
+        "total": 726,
         "wend": 51,
         "wordle": 140,
         "zip": 130
       },
       "matt_mcgovern": {
         "crossclimb": 64,
-        "patches": 51,
-        "queens": 83,
+        "patches": 52,
+        "queens": 84,
         "tango": 186,
-        "total": 672,
-        "wend": 42,
-        "wordle": 130,
-        "zip": 116
+        "total": 677,
+        "wend": 43,
+        "wordle": 131,
+        "zip": 117
       },
       "\ud83d\udc22\ud83d\udc0d\ud83e\udd8e\ud83e\udd96\ud83e\udeb2andrea": {
         "crossclimb": 49,
