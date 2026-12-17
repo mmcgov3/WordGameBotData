@@ -1,28 +1,28 @@
 {
   "lifetime": {
     "elidarose": {
-      "crossclimb": 217,
+      "crossclimb": 218,
       "patches": 54,
-      "queens": 164,
-      "tango": 116,
-      "total": 1005,
-      "wend": 73,
+      "queens": 165,
+      "tango": 117,
+      "total": 1010,
+      "wend": 74,
       "wordle": 200,
-      "zip": 181
+      "zip": 182
     },
     "matt_mcgovern": {
       "crossclimb": 102,
-      "patches": 78,
+      "patches": 79,
       "queens": 164,
       "tango": 235,
-      "total": 995,
+      "total": 997,
       "wend": 61,
-      "wordle": 174,
+      "wordle": 175,
       "zip": 181
     }
   },
   "meta": {
-    "last_processed_day_ny": "2026-12-15"
+    "last_processed_day_ny": "2026-12-16"
   },
   "monthly": {
     "2026-01": {
@@ -241,23 +241,23 @@
     },
     "2026-12": {
       "elidarose": {
-        "crossclimb": 10,
+        "crossclimb": 11,
         "patches": 6,
-        "queens": 6,
-        "tango": 4,
-        "total": 45,
-        "wend": 4,
+        "queens": 7,
+        "tango": 5,
+        "total": 50,
+        "wend": 5,
         "wordle": 7,
-        "zip": 8
+        "zip": 9
       },
       "matt_mcgovern": {
         "crossclimb": 3,
-        "patches": 8,
+        "patches": 9,
         "queens": 8,
         "tango": 10,
-        "total": 52,
+        "total": 54,
         "wend": 10,
-        "wordle": 7,
+        "wordle": 8,
         "zip": 6
       }
     }
@@ -265,23 +265,23 @@
   "yearly": {
     "2026": {
       "elidarose": {
-        "crossclimb": 217,
+        "crossclimb": 218,
         "patches": 54,
-        "queens": 164,
-        "tango": 116,
-        "total": 1005,
-        "wend": 73,
+        "queens": 165,
+        "tango": 117,
+        "total": 1010,
+        "wend": 74,
         "wordle": 200,
-        "zip": 181
+        "zip": 182
       },
       "matt_mcgovern": {
         "crossclimb": 102,
-        "patches": 78,
+        "patches": 79,
         "queens": 164,
         "tango": 235,
-        "total": 995,
+        "total": 997,
         "wend": 61,
-        "wordle": 174,
+        "wordle": 175,
         "zip": 181
       }
     }
