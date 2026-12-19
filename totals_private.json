@@ -5,24 +5,24 @@
       "patches": 55,
       "queens": 165,
       "tango": 118,
-      "total": 1012,
+      "total": 1013,
       "wend": 74,
       "wordle": 200,
-      "zip": 182
+      "zip": 183
     },
     "matt_mcgovern": {
-      "crossclimb": 103,
-      "patches": 79,
-      "queens": 165,
-      "tango": 235,
-      "total": 1002,
-      "wend": 62,
-      "wordle": 176,
+      "crossclimb": 104,
+      "patches": 80,
+      "queens": 166,
+      "tango": 236,
+      "total": 1008,
+      "wend": 63,
+      "wordle": 177,
       "zip": 182
     }
   },
   "meta": {
-    "last_processed_day_ny": "2026-12-17"
+    "last_processed_day_ny": "2026-12-18"
   },
   "monthly": {
     "2026-01": {
@@ -245,19 +245,19 @@
         "patches": 7,
         "queens": 7,
         "tango": 6,
-        "total": 52,
+        "total": 53,
         "wend": 5,
         "wordle": 7,
-        "zip": 9
+        "zip": 10
       },
       "matt_mcgovern": {
-        "crossclimb": 4,
-        "patches": 9,
-        "queens": 9,
-        "tango": 10,
-        "total": 59,
-        "wend": 11,
-        "wordle": 9,
+        "crossclimb": 5,
+        "patches": 10,
+        "queens": 10,
+        "tango": 11,
+        "total": 65,
+        "wend": 12,
+        "wordle": 10,
         "zip": 7
       }
     }
@@ -269,19 +269,19 @@
         "patches": 55,
         "queens": 165,
         "tango": 118,
-        "total": 1012,
+        "total": 1013,
         "wend": 74,
         "wordle": 200,
-        "zip": 182
+        "zip": 183
       },
       "matt_mcgovern": {
-        "crossclimb": 103,
-        "patches": 79,
-        "queens": 165,
-        "tango": 235,
-        "total": 1002,
-        "wend": 62,
-        "wordle": 176,
+        "crossclimb": 104,
+        "patches": 80,
+        "queens": 166,
+        "tango": 236,
+        "total": 1008,
+        "wend": 63,
+        "wordle": 177,
         "zip": 182
       }
     }

@@ -25,10 +25,10 @@
       "patches": 7,
       "queens": 29,
       "tango": 5,
-      "total": 61,
+      "total": 62,
       "wend": 4,
       "wordle": 0,
-      "zip": 11
+      "zip": 12
     },
     "Tyz": {
       "crossclimb": 0,
@@ -49,13 +49,13 @@
       "zip": 130
     },
     "matt_mcgovern": {
-      "crossclimb": 66,
-      "patches": 53,
-      "queens": 84,
-      "tango": 186,
-      "total": 686,
-      "wend": 45,
-      "wordle": 133,
+      "crossclimb": 67,
+      "patches": 54,
+      "queens": 85,
+      "tango": 187,
+      "total": 692,
+      "wend": 46,
+      "wordle": 134,
       "zip": 119
     },
     "\ud83d\udc22\ud83d\udc0d\ud83e\udd8e\ud83e\udd96\ud83e\udeb2andrea": {
@@ -70,7 +70,7 @@
     }
   },
   "meta": {
-    "last_processed_day_ny": "2026-12-17"
+    "last_processed_day_ny": "2026-12-18"
   },
   "monthly": {
     "2026-01": {
@@ -513,10 +513,10 @@
         "patches": 4,
         "queens": 10,
         "tango": 2,
-        "total": 22,
+        "total": 23,
         "wend": 2,
         "wordle": 0,
-        "zip": 3
+        "zip": 4
       },
       "elidarose": {
         "crossclimb": 10,
@@ -529,13 +529,13 @@
         "zip": 7
       },
       "matt_mcgovern": {
-        "crossclimb": 5,
-        "patches": 7,
-        "queens": 5,
-        "tango": 9,
-        "total": 52,
-        "wend": 10,
-        "wordle": 9,
+        "crossclimb": 6,
+        "patches": 8,
+        "queens": 6,
+        "tango": 10,
+        "total": 58,
+        "wend": 11,
+        "wordle": 10,
         "zip": 7
       }
     }
@@ -567,10 +567,10 @@
         "patches": 7,
         "queens": 29,
         "tango": 5,
-        "total": 61,
+        "total": 62,
         "wend": 4,
         "wordle": 0,
-        "zip": 11
+        "zip": 12
       },
       "Tyz": {
         "crossclimb": 0,
@@ -591,13 +591,13 @@
         "zip": 130
       },
       "matt_mcgovern": {
-        "crossclimb": 66,
-        "patches": 53,
-        "queens": 84,
-        "tango": 186,
-        "total": 686,
-        "wend": 45,
-        "wordle": 133,
+        "crossclimb": 67,
+        "patches": 54,
+        "queens": 85,
+        "tango": 187,
+        "total": 692,
+        "wend": 46,
+        "wordle": 134,
         "zip": 119
       },
       "\ud83d\udc22\ud83d\udc0d\ud83e\udd8e\ud83e\udd96\ud83e\udeb2andrea": {
