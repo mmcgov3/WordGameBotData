@@ -39,21 +39,21 @@
       "zip": 0
     },
     "elidarose": {
-      "crossclimb": 181,
+      "crossclimb": 182,
       "patches": 45,
-      "queens": 87,
+      "queens": 88,
       "tango": 98,
-      "total": 734,
-      "wend": 52,
+      "total": 738,
+      "wend": 53,
       "wordle": 141,
-      "zip": 130
+      "zip": 131
     },
     "matt_mcgovern": {
       "crossclimb": 67,
-      "patches": 54,
+      "patches": 55,
       "queens": 85,
-      "tango": 187,
-      "total": 692,
+      "tango": 188,
+      "total": 694,
       "wend": 46,
       "wordle": 134,
       "zip": 119
@@ -70,7 +70,7 @@
     }
   },
   "meta": {
-    "last_processed_day_ny": "2026-12-18"
+    "last_processed_day_ny": "2026-12-19"
   },
   "monthly": {
     "2026-01": {
@@ -519,21 +519,21 @@
         "zip": 4
       },
       "elidarose": {
-        "crossclimb": 10,
+        "crossclimb": 11,
         "patches": 6,
-        "queens": 2,
+        "queens": 3,
         "tango": 5,
-        "total": 41,
-        "wend": 4,
+        "total": 45,
+        "wend": 5,
         "wordle": 7,
-        "zip": 7
+        "zip": 8
       },
       "matt_mcgovern": {
         "crossclimb": 6,
-        "patches": 8,
+        "patches": 9,
         "queens": 6,
-        "tango": 10,
-        "total": 58,
+        "tango": 11,
+        "total": 60,
         "wend": 11,
         "wordle": 10,
         "zip": 7
@@ -581,21 +581,21 @@
         "zip": 0
       },
       "elidarose": {
-        "crossclimb": 181,
+        "crossclimb": 182,
         "patches": 45,
-        "queens": 87,
+        "queens": 88,
         "tango": 98,
-        "total": 734,
-        "wend": 52,
+        "total": 738,
+        "wend": 53,
         "wordle": 141,
-        "zip": 130
+        "zip": 131
       },
       "matt_mcgovern": {
         "crossclimb": 67,
-        "patches": 54,
+        "patches": 55,
         "queens": 85,
-        "tango": 187,
-        "total": 692,
+        "tango": 188,
+        "total": 694,
         "wend": 46,
         "wordle": 134,
         "zip": 119

@@ -1,28 +1,28 @@
 {
   "lifetime": {
     "elidarose": {
-      "crossclimb": 218,
+      "crossclimb": 219,
       "patches": 55,
-      "queens": 165,
+      "queens": 166,
       "tango": 118,
-      "total": 1013,
-      "wend": 74,
+      "total": 1016,
+      "wend": 75,
       "wordle": 200,
       "zip": 183
     },
     "matt_mcgovern": {
       "crossclimb": 104,
-      "patches": 80,
+      "patches": 81,
       "queens": 166,
-      "tango": 236,
-      "total": 1008,
+      "tango": 237,
+      "total": 1011,
       "wend": 63,
       "wordle": 177,
-      "zip": 182
+      "zip": 183
     }
   },
   "meta": {
-    "last_processed_day_ny": "2026-12-18"
+    "last_processed_day_ny": "2026-12-19"
   },
   "monthly": {
     "2026-01": {
@@ -241,48 +241,48 @@
     },
     "2026-12": {
       "elidarose": {
-        "crossclimb": 11,
+        "crossclimb": 12,
         "patches": 7,
-        "queens": 7,
+        "queens": 8,
         "tango": 6,
-        "total": 53,
-        "wend": 5,
+        "total": 56,
+        "wend": 6,
         "wordle": 7,
         "zip": 10
       },
       "matt_mcgovern": {
         "crossclimb": 5,
-        "patches": 10,
+        "patches": 11,
         "queens": 10,
-        "tango": 11,
-        "total": 65,
+        "tango": 12,
+        "total": 68,
         "wend": 12,
         "wordle": 10,
-        "zip": 7
+        "zip": 8
       }
     }
   },
   "yearly": {
     "2026": {
       "elidarose": {
-        "crossclimb": 218,
+        "crossclimb": 219,
         "patches": 55,
-        "queens": 165,
+        "queens": 166,
         "tango": 118,
-        "total": 1013,
-        "wend": 74,
+        "total": 1016,
+        "wend": 75,
         "wordle": 200,
         "zip": 183
       },
       "matt_mcgovern": {
         "crossclimb": 104,
-        "patches": 80,
+        "patches": 81,
         "queens": 166,
-        "tango": 236,
-        "total": 1008,
+        "tango": 237,
+        "total": 1011,
         "wend": 63,
         "wordle": 177,
-        "zip": 182
+        "zip": 183
       }
     }
   }
